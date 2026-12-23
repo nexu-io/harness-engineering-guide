@@ -8,6 +8,9 @@
   <em>The practical guide to building AI agent harnesses — with real code examples you can copy and run.</em>
 </p>
 
+> [!TIP]
+> Built by the **[OpenDesign](https://open-design.ai/studio?utm_source=github&utm_medium=referral&utm_campaign=repo_to_cloud&utm_content=harness_guide_top_en)** team — try our AI creative agent workspace directly in your browser with zero setup.
+
 <p align="center">
   <a href="https://github.com/nexu-io/harness-engineering-guide/stargazers"><img src="https://img.shields.io/github/stars/nexu-io/harness-engineering-guide?style=social" alt="Stars"></a>
   <a href="https://github.com/nexu-io/harness-engineering-guide/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License"></a>

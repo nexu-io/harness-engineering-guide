@@ -8,6 +8,9 @@
   <em>构建 AI Agent Harness 的实战指南——每篇文章都有可复制运行的真实代码。</em>
 </p>
 
+> [!TIP]
+> 由 **[OpenDesign](https://open-design.ai/studio?utm_source=github&utm_medium=referral&utm_campaign=repo_to_cloud&utm_content=harness_guide_top_zh)** 团队开源维护 — 欢迎直接在浏览器体验我们的云端 AI 创意 Agent 工作台，免安装开箱即用。
+
 <p align="center">
   <a href="https://github.com/nexu-io/harness-engineering-guide/stargazers"><img src="https://img.shields.io/github/stars/nexu-io/harness-engineering-guide?style=social" alt="Stars"></a>
   <a href="https://github.com/nexu-io/harness-engineering-guide/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License"></a>
