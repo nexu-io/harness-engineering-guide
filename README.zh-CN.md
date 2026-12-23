@@ -9,7 +9,7 @@
 </p>
 
 > [!TIP]
-> 由 **[OpenDesign](https://open-design.ai/studio?utm_source=github&utm_medium=referral&utm_campaign=repo_to_cloud&utm_content=harness_guide_top_zh)** 团队开源维护 — 欢迎直接在浏览器体验我们的云端 AI 创意 Agent 工作台，免安装开箱即用。
+> 由 **[OpenDesign](https://open-design.ai/?utm_source=github&utm_medium=referral&utm_campaign=repo_to_cloud&utm_content=harness_guide_top_zh)** 团队开源维护 — 欢迎直接在浏览器体验我们的云端 AI 创意 Agent 工作台，免安装开箱即用。
 
 <p align="center">
   <a href="https://github.com/nexu-io/harness-engineering-guide/stargazers"><img src="https://img.shields.io/github/stars/nexu-io/harness-engineering-guide?style=social" alt="Stars"></a>
